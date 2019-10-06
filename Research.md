@@ -89,15 +89,15 @@ effectively handling operational errors
 providing simple yet consistent user interface
 User acceptance majorly depends upon how user can use the software. UI is the only way for users to perceive the system. A well performing software system must also be equipped with attractive, clear, consistent and responsive user interface. Otherwise the functionalities of software system can not be used in convenient way. A system is said be good if it provides means to use it efficiently. User interface requirements are briefly mentioned below -
 
-Content presentation
-Easy Navigation
-Simple interface
-Responsive
-Consistent UI elements
-Feedback mechanism
-Default settings
-Purposeful layout
-Strategical use of color and texture.
-Provide help information
-User centric approach
-Group based view settings.
+* Content presentation
+* Easy Navigation
+* Simple interface
+* Responsive
+* Consistent UI elements
+* Feedback mechanism
+* Default settings
+* Purposeful layout
+* Strategical use of color and texture.
+* Provide help information
+* User centric approach
+* Group based view settings.
