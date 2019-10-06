@@ -21,7 +21,9 @@ Many more commands can be found from the following link.
 
 ## 3. Software Requirements
 Software Requirements Characteristics ([Source](https://www.tutorialspoint.com/software_engineering/software_requirements.htm))
-Gathering software requirements is the foundation of the entire software development project. Hence they must be clear, correct and well-defined.
+
+Gathering software requirements is the foundation of the entire software development project. 
+Hence they must be clear, correct and well-defined.
 
 **A complete Software Requirement Specifications must be:**
 
@@ -69,9 +71,13 @@ Requirements, which are not related to functional aspect of software, fall into 
 Requirements are categorized logically as
 
 Must Have : Software cannot be said operational without them.
+
 Should have : Enhancing the functionality of software.
+
 Could have : Software can still properly function with these requirements.
+
 Wish list : These requirements do not map to any objectives of software.
+
 While developing software, ‘Must have’ must be implemented, ‘Should have’ is a matter of debate with stakeholders and negation, whereas ‘could have’ and ‘wish list’ can be kept for software updates.
 
 User Interface requirements
@@ -95,9 +101,3 @@ Strategical use of color and texture.
 Provide help information
 User centric approach
 Group based view settings.
-
-
-
-
-
-
