@@ -3,5 +3,13 @@ This is a content builder application in which every content may have its own po
 
 Functional Requirements
 ## 1. User Types & Account Features
-1.1. Users login to the system with their email and password.
-1.1. Users can sign up providing necessary account data in addition to email, password, first name, and last name
+* Users login to the system with their email and password.
+* Users can sign up providing necessary account data in addition to email, password, first name, and last name
+* Users can delete their account
+* Email address is the unique key for the users.
+* An account could be one of three types: Admin, Content Builder or Basic User.
+* Admin:
+* Content Builder:
+* Basic User:
+
+
