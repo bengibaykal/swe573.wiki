@@ -2,24 +2,38 @@
 This is a  requirement analysis of content builder application in which every content may have its own posts those could be created by the users and they are under the contents which are already created by the content builders. Contents may be different or similar subjects but they may have their own specific features, all posts inside a content will follow the same features as the content has. Users can create posts and add some media or additional information according to the content type.
 
 Functional Requirements
-## 1. User Types & Account Features
-* Users login to the system with their email and password.
-* Users can sign up providing necessary account data in addition to email, password, first name, and last name
-* Users can delete their account
-* Email address is the unique key for the users.
-* An account could be one of three types: Admin, Content Builder or Basic User.
+## 1. User & Account Requirements
+* Users shall sign up providing necessary email, password, first name, and surname information.
+* User shall login to the system with their email and password.
+* User shall redirected to the home page after login.
+* Users shall delete their account and all related info about them will be deleted.
+* An account shall be one of three types: Admin, Content Builder or Basic User.
 * Admin: Have all rights read,write,delete and giving rights to other users.
 * Content Builder: Can create contents, specify the data types, create and delete posts.
 * Basic User: Can create and delete posts.
+* One user always sign up as a basic user then it may be converted to the content builder by admin.
 
-## 2. Content Features
-* Contents could be only created by content builders. Basic users and content builders can create posts under it.
+## 2. Content Requirements
+* Contents shall be only created by content builders. Basic users and content builders shall create posts under it.
 * All contents are unique and there could be more than one content which is about same topic.
 * Contents will be active unless they are deleted by the content builder.
-* Contents ingredients created and they remain same after its creation.
-* Contents could be deleted but not archived.
+* Contents ingredients and data types created and they remain same after its creation.
+* Contents shall only be deleted by the content builder.
 
-## 3. Post features
-* Posts can be created only under specific content by entering information according to the content type.
-* Post types are specified by the content type, which is determined in the creation phase of the content.
+## 3. Post Requirements
+* Posts shall be created only under specific topic.
+* Post types are specified by the content data types, which shall be determined in the creation phase of the content.
+* Posts shall be commented by creating another post.
+* Post shall include text, image, video, coordinates.
+
+## 4. Search Requirements
+* User shall search about a topic within the contents.
+* User shall search from the home page.
+* User shall find the best matches according to his/her search.
+* System shall show list of matching result beginning best match to least match.
+
+## 5. Homepage Requirements
+* User shall see the search field, best voted contents and also create post option.
+* User shall redirected to homepage after login.
+* Homepage shall show the listing the best voted contents, if votes are same content
 
