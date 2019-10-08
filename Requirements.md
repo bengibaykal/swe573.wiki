@@ -35,5 +35,7 @@ Functional Requirements
 ## 5. Homepage Requirements
 * User shall see the search field, best voted contents and also create post option.
 * User shall redirected to homepage after login.
-* Homepage shall show the listing the best voted contents, if votes are same content
+* Homepage shall show the listing the best voted contents, if votes are same voted, they will be listed according to newest one.
+* Content builder shall choose create content section from the homepage.
+
 
