@@ -19,6 +19,7 @@ Functional Requirements
 * Contents will be active unless they are deleted by the content builder.
 * Contents ingredients and data types created and they remain same after its creation.
 * Contents shall only be deleted by the content builder.
+* New data types could be created by the content builder! They should be included in all posts under that content.
 
 ## 3. Post Requirements
 * Posts shall be created only under specific topic.
