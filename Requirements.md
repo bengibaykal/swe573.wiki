@@ -3,10 +3,10 @@ This is a  requirement analysis of content builder application in which every co
 
 Functional Requirements
 ## 1. User & Account Requirements
-* Users shall sign up providing necessary email, password, first name, and surname information.
+* All types of users shall sign up providing email, password, first name, and surname information.
 * User shall login to the system with their email and password.
 * User shall redirected to the home page after login.
-* Users shall delete their account and all related info about them will be deleted.
+* Users can delete their account and all related info about them will be deleted.
 * An account shall be one of three types: Admin, Content Builder or Basic User.
 * Admin: Have all rights read,write,delete and giving rights to other users.
 * Content Builder: Can create contents, specify the data types, create and delete posts.
@@ -16,10 +16,11 @@ Functional Requirements
 ## 2. Content Requirements
 * Contents shall be only created by content builders. Basic users and content builders shall create posts under it.
 * All contents are unique and there could be more than one content which is about same topic.
-* Contents will be active unless they are deleted by the content builder.
+* Contents will be active and posts could be added under it unless they are deleted by the content builder.
 * Contents ingredients and data types created and they remain same after its creation.
 * Contents shall only be deleted by the content builder.
-* New data types could be created by the content builder! They should be included in all posts under that content.
+* **New data types could be created by the content builder! They should be included in all posts under that content.**
+* Every content has its specific data types so system should provide all possible data type definitions which could be added by content builder.
 
 ## 3. Post Requirements
 * Posts shall be created only under specific topic.
