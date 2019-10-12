@@ -6,8 +6,7 @@ Functional Requirements
 * All types of users shall sign up providing email, password, first name, and surname information.
 * User shall login to the system with their email and password.
 * User shall redirected to the home page after login.
-* Users can delete their account and all related info about them will be deleted.
-* An account shall be one of three types: Admin, Content Builder or Basic User.
+* An account shall be one of three types: Admin, Content Builder or Content User.
 * Admin: Have all rights read,write,delete and giving rights to other users.
 * Content Builder: Can create contents, specify the data types, create and delete posts.
 * Basic User: Can create and delete posts.
