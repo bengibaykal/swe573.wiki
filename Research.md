@@ -18,6 +18,31 @@ Many more commands can be found from the following link.
 
 
 ## 2. Using WikiData
+Wiki data API is using as the semantic tag source with the custom tag name.
+To be able to fetch data regarding the search query from wikidata below view is using in the application:
+
+`def addTag(request):
+    r_json = {}
+    if request.POST:
+        API_ENDPOINT = "https://www.wikidata.org/w/api.php"
+        query = request.POST['tags2']
+        query.replace(" ", "&")
+
+
+        params = {
+            'action': 'wbsearchentities',
+            'format': 'json',
+            'language': 'en',
+            'limit': '20',
+            'search': query
+        }
+        wiki_request = requests.get(API_ENDPOINT, params=params)
+        r_json = wiki_request.json()['search']
+        r_json = json.dumps(r_json)
+        r_json = json.loads(r_json)
+        print(r_json)
+    return render(request, 'communities/addTag.html', {'r_json': r_json})`
+
 
 ## 3. Software Requirements
 Software Requirements Characteristics ([Source](https://www.tutorialspoint.com/software_engineering/software_requirements.htm))
