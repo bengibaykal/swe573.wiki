@@ -21,14 +21,14 @@ Many more commands can be found from the following link.
 Wiki data API is using as the semantic tag source with the custom tag name.
 To be able to fetch data regarding the search query from wikidata below view is using in the application:
 
-`def addTag(request):
+`
+
+def addTag(request):
     r_json = {}
     if request.POST:
         API_ENDPOINT = "https://www.wikidata.org/w/api.php"
         query = request.POST['tags2']
         query.replace(" ", "&")
-
-
         params = {
             'action': 'wbsearchentities',
             'format': 'json',
@@ -41,7 +41,9 @@ To be able to fetch data regarding the search query from wikidata below view is 
         r_json = json.dumps(r_json)
         r_json = json.loads(r_json)
         print(r_json)
-    return render(request, 'communities/addTag.html', {'r_json': r_json})`
+    return render(request, 'communities/addTag.html', {'r_json': r_json})
+
+`
 
 
 ## 3. Software Requirements
