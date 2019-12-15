@@ -116,5 +116,25 @@ This executes query and discards the result. Write the query the same way you wo
 
 Note: One might expect that writing SELECT directly would accomplish this result, but at present the only accepted way to do it is PERFORM. A SQL command that can return rows, such as SELECT, will be rejected as an error unless it has an INTO clause.
 
-### 5. Django 
+### 5. How to merge django querysets?
+
+In django when filtering the results of json fields, you may need to create a queryset which includes the wanted objects for your search result for example, and you may need to add objects in a for loop as queryset result.
+
+This is how you can do it!
+Merging operator:
+
+wanted_id = qs | wanted_id
+
+Example
+`    if is_valid_queryparam(id_exact_query):
+        qs = DataTypeObject.objects.all()
+        qs = qs.filter(fields__icontains=id_exact_query)
+        wanted_id = qs.filter(id = 1000000)
+        for p in qs:
+            print(p.fields['fields'][-1]['value'])
+            if id_exact_query in p.fields['fields'][-1]['value']:
+               print(p)
+               qs = DataTypeObject.objects.filter(id = p.id)
+               wanted_id = qs | wanted_id
+            qs = wanted_id`
 
