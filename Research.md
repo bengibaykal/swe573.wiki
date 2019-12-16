@@ -113,19 +113,10 @@ User acceptance majorly depends upon how user can use the software. UI is the on
 * User centric approach
 * Group based view settings.
 
-### 4. Dynamically adding datatypes to the databases on postgresql
+### 4. JSON- dict - template handling
 
-Executing a Command With No Result [Click](https://www.postgresql.org/docs/9.6/plpgsql-statements.html)
+[Django: Generate corresponding JSON and rendered template (HTML) views from the same data dictionary.](https://gist.github.com/dminkovsky/4696499)
 
-For any SQL command that does not return rows, for example INSERT without a RETURNING clause, you can execute the command within a PL/pgSQL function just by writing the command.
-
-Sometimes it is useful to evaluate an expression or SELECT query but discard the result, for example when calling a function that has side-effects but no useful result value. To do this in PL/pgSQL, use the PERFORM statement:
-
-**PERFORM query;**
-
-This executes query and discards the result. Write the query the same way you would write an SQL SELECT command, but replace the initial keyword SELECT with PERFORM. For WITH queries, use PERFORM and then place the query in parentheses. (In this case, the query can only return one row.) PL/pgSQL variables will be substituted into the query just as for commands that return no result, and the plan is cached in the same way. Also, the special variable FOUND is set to true if the query produced at least one row, or false if it produced no rows.
-
-Note: One might expect that writing SELECT directly would accomplish this result, but at present the only accepted way to do it is PERFORM. A SQL command that can return rows, such as SELECT, will be rejected as an error unless it has an INTO clause.
 
 ### 5. How to merge django querysets?
 
